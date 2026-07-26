@@ -28,10 +28,8 @@ Ikuti langkah-langkah berikut untuk mengunduh dan menjalankan PulseFi di *local 
 ### 1. Clone Repository & Masuk ke Folder
 Buka terminal dan jalankan:
 ```bash
-git clone https://github.com/username-anda/pulsefi-tailwind.git
-cd pulsefi-tailwind
+git clone https://github.com/mirzadfrpl/pulsefi-fe.git
 ```
-*(Ganti URL di atas dengan URL repository GitHub Anda yang sebenarnya)*
 
 ### 2. Pilih Branch yang Tepat
 **Untuk pengembangan fitur (Development):**
